@@ -7,7 +7,7 @@ I build tools that make AI coding agents worth trusting: MCP servers, agent skil
 **Agent infrastructure**: MCP servers that connect agents to real systems.
 
 - [mcp-git-commit-generator](https://github.com/theoklitosBam7/mcp-git-commit-generator): writes Conventional Commit messages from staged Git changes. Published on [PyPI](https://pypi.org/project/mcp-git-commit-generator/).
-- [decision-model-mcp-server](https://github.com/theoklitosBam7/decision-model-mcp-server): classifies and scores agent state, and checks proposed tool calls against an allow, review, or block policy.
+- [tb-verdict-kit](https://github.com/theoklitosBam7/tb-verdict-kit): an MCP server, SDK, and CLI for decision models. It classifies and scores agent state, and checks proposed tool calls against an advisory allow, review, or block policy. It supports Ollama, TypeSafe AI, and OpenCode Go.
 
 **Agent workflows**: skills, subagents, and prompts that give agents an engineering process.
 
@@ -22,11 +22,12 @@ I build tools that make AI coding agents worth trusting: MCP servers, agent skil
 
 ## Writing and teaching
 
+- [What Makes an AI Coding Agent Worth Trusting](https://www.bampouris.eu/blog/agents-worth-trusting/)
 - [Mastering React useEffect: An AI Agent Skill for Idiomatic Side Effects](https://www.bampouris.eu/blog/react-useeffect-guide-skill/)
 - [Pi Coding Agent: A Self-Documenting, Extensible AI Partner](https://www.bampouris.eu/blog/pi-self-documenting/)
-- [Course: Dependency Injection in TypeScript (Frontend)](https://www.bampouris.eu/courses/dependency-injection/)
+- [Learning library: Dependency Injection in TypeScript (Frontend)](https://www.bampouris.eu/courses/dependency-injection/): short, framework-free lessons on injection, inversion of control, and testability.
 
-More on [bampouris.eu](https://www.bampouris.eu).
+The portfolio and the full learning library are on [bampouris.eu](https://www.bampouris.eu).
 
 ## Find me
 

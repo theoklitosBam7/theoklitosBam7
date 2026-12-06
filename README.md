@@ -1,8 +1,14 @@
+<p>
+  <a href="https://www.bampouris.eu">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+      <img alt="Theoklitos Bampouris. Tools that make AI coding agents worth trusting. bampouris.eu" src="./assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
+
 <div align="center">
-
-# Hi, I'm Theoklitos 👋
-
-### I build tools that make AI coding agents worth trusting.
 
 **See** what an agent is about to do · **Decide** when it needs human review · **Check** what actually changed
 

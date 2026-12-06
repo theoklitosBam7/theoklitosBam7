@@ -38,5 +38,14 @@ Developer apps: [Markdown Studio](https://github.com/theoklitosBam7/markdown-stu
 
 ## Writing and teaching
 
-- **Read:** [What Makes an AI Coding Agent Worth Trusting](https://www.bampouris.eu/blog/agents-worth-trusting/)
-- **Learn:** [Dependency Injection in TypeScript](https://www.bampouris.eu/courses/dependency-injection/), a series of short, framework-free lessons.
+**Latest posts**
+
+<!-- BLOG-POST-LIST:START -->
+- [What Makes an AI Coding Agent Worth Trusting](https://www.bampouris.eu/blog/agents-worth-trusting/)
+- [Mastering React useEffect: An AI Agent Skill for Idiomatic Side Effects](https://www.bampouris.eu/blog/react-useeffect-guide-skill/)
+- [Pi Coding Agent: A Self-Documenting, Extensible AI Partner](https://www.bampouris.eu/blog/pi-self-documenting/)
+<!-- BLOG-POST-LIST:END -->
+
+**Learn:** [Dependency Injection in TypeScript](https://www.bampouris.eu/courses/dependency-injection/), a series of short, framework-free lessons.
+
+[More on bampouris.eu →](https://www.bampouris.eu/blog/)

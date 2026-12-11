@@ -16,13 +16,23 @@
 
 </div>
 
-## Featured demo: Triage
+## Demos
 
-https://github.com/user-attachments/assets/68d58e5d-fe2c-4fce-a319-fc1f2782301c
+### Triage
+
+https://github.com/user-attachments/assets/51361f1f-b46a-4f26-9012-dc34b327b224
 
 A dark mode request goes to the feature team with low urgency. [Triage](https://github.com/theoklitosBam7/triage) uses the Verdict Kit SDK and a local Ollama model to make that call.
 
 **[Run it locally](https://github.com/theoklitosBam7/triage#run-the-demo)**
+
+### Verdict Kit in Pi
+
+https://github.com/user-attachments/assets/50a4ea96-43b6-47a2-b429-a8bd8322626d
+
+Verdict Kit checks each tool call in Pi and answers allow, review, or block. The demo shows a test run, a deploy that waits for the operator, and a blocked `rm -rf src`.
+
+[Set up the Pi integration →](https://github.com/theoklitosBam7/tb-verdict-kit/tree/main/integrations/pi)
 
 ## Coding agent tools
 

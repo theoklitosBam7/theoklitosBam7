@@ -18,14 +18,6 @@
 
 ## Demos
 
-### Triage
-
-https://github.com/user-attachments/assets/51361f1f-b46a-4f26-9012-dc34b327b224
-
-A dark mode request goes to the feature team with low urgency. [Triage](https://github.com/theoklitosBam7/triage) uses the Verdict Kit SDK and a local Ollama model to make that call.
-
-**[Run it locally](https://github.com/theoklitosBam7/triage#run-the-demo)**
-
 ### Verdict Kit in Pi
 
 https://github.com/user-attachments/assets/50a4ea96-43b6-47a2-b429-a8bd8322626d
@@ -33,6 +25,22 @@ https://github.com/user-attachments/assets/50a4ea96-43b6-47a2-b429-a8bd8322626d
 Verdict Kit checks each tool call in Pi and answers allow, review, or block. The demo shows a test run, a deploy that waits for the operator, and a blocked `rm -rf src`.
 
 [Set up the Pi integration →](https://github.com/theoklitosBam7/tb-verdict-kit/tree/main/integrations/pi)
+
+### Issue Atlas
+
+https://github.com/user-attachments/assets/0a125eac-5ead-405b-9ed3-5fb049f3f395
+
+Enter a GitHub repository and Issue Atlas charts its open issues into Now, Next, and Later lanes. Verdict Kit suggests a lane and effort for each issue, sends close calls to review, and picks a first step.
+
+**[Run it locally](https://github.com/theoklitosBam7/issue-atlas#run-it)**
+
+### Triage
+
+https://github.com/user-attachments/assets/51361f1f-b46a-4f26-9012-dc34b327b224
+
+A dark mode request goes to the feature team with low urgency. [Triage](https://github.com/theoklitosBam7/triage) uses the Verdict Kit SDK and a local Ollama model to make that call.
+
+**[Run it locally](https://github.com/theoklitosBam7/triage#run-the-demo)**
 
 ## Coding agent tools
 

@@ -59,9 +59,9 @@ Developer apps: [Markdown Studio](https://github.com/theoklitosBam7/markdown-stu
 **Latest posts**
 
 <!-- BLOG-POST-LIST:START -->
+- [Why I stopped opening pull requests for myself](https://www.bampouris.eu/blog/why-i-stopped-opening-pull-requests-for-myself/)
 - [What Makes an AI Coding Agent Worth Trusting](https://www.bampouris.eu/blog/agents-worth-trusting/)
 - [Mastering React useEffect: An AI Agent Skill for Idiomatic Side Effects](https://www.bampouris.eu/blog/react-useeffect-guide-skill/)
-- [Pi Coding Agent: A Self-Documenting, Extensible AI Partner](https://www.bampouris.eu/blog/pi-self-documenting/)
 <!-- BLOG-POST-LIST:END -->
 
 **Learn:** [Dependency Injection in TypeScript](https://www.bampouris.eu/courses/dependency-injection/), a series of short, framework-free lessons.

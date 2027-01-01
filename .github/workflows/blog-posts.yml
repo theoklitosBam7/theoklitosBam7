@@ -17,7 +17,7 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: "https://www.bampouris.eu/rss.xml"
-          max_post_count: 3
+          max_post_count: 2
           commit_message: "chore: update latest blog posts"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"

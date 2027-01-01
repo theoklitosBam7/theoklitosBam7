@@ -8,62 +8,41 @@
   </a>
 </p>
 
-<div align="center">
+I'm a software engineer in Greece. I build MCP servers, agent skills and developer tools for people who work with AI coding agents. My background is in front-end development with Angular, React and TypeScript.
 
-**See** what an agent is about to do · **Decide** when it needs human review · **Check** what actually changed
+**I'm open to freelance work on AI developer tooling.** Message me on [LinkedIn](https://linkedin.com/in/theoklitosbam7) or [X](https://x.com/theoklitosBam7), or visit [bampouris.eu](https://www.bampouris.eu).
 
-[Website](https://www.bampouris.eu) · [Writing](#writing-and-teaching) · [LinkedIn](https://linkedin.com/in/theoklitosbam7) · [X](https://x.com/theoklitosBam7)
+## Verdict Kit: structured decisions for apps and agents
 
-</div>
+[Verdict Kit](https://github.com/theoklitosBam7/tb-verdict-kit) asks a decision model a narrow question and returns an answer that code can use: a label, a score, or a yes or no with its probability. It is an MCP server, an SDK and a CLI, and it works with local Ollama models or hosted ones.
 
-## Demos
-
-### Verdict Kit in Pi
+- **In an app:** [Triage](https://github.com/theoklitosBam7/triage) picks the team and urgency for a support ticket.
+- **In planning:** [Issue Atlas](https://github.com/theoklitosBam7/issue-atlas) suggests a Now, Next or Later lane for each GitHub issue and sends close calls to you.
+- **In a coding agent:** the [Pi integration](https://github.com/theoklitosBam7/tb-verdict-kit/tree/main/integrations/pi) reviews consequential tool calls. In this demo, a test run passes, a deploy waits for the operator and `rm -rf src` is blocked.
 
 https://github.com/user-attachments/assets/50a4ea96-43b6-47a2-b429-a8bd8322626d
 
-Verdict Kit checks each tool call in Pi and answers allow, review, or block. The demo shows a test run, a deploy that waits for the operator, and a blocked `rm -rf src`.
+The tool-call policy is advisory, so keep your agent's own permissions on. [See how the models scored →](https://theoklitosbam7.github.io/tb-verdict-kit/)
 
-[Set up the Pi integration →](https://github.com/theoklitosBam7/tb-verdict-kit/tree/main/integrations/pi)
+## Use with your coding agent
 
-### Issue Atlas
+- [Agent Skills](https://github.com/theoklitosBam7/skills) has 19 skills for jobs such as finding what a change could break. They work in Claude Code, Codex, Amp and Pi.
+- [tb-pi-package](https://github.com/theoklitosBam7/tb-pi-package) adds subagents, structured questions, web search and cost reports to Pi.
+- [MCP Git Commit Generator](https://github.com/theoklitosBam7/mcp-git-commit-generator) helps your agent write a Conventional Commit message from staged changes only. It is [on PyPI](https://pypi.org/project/mcp-git-commit-generator/).
 
-https://github.com/user-attachments/assets/0a125eac-5ead-405b-9ed3-5fb049f3f395
+## Open in your browser
 
-Enter a GitHub repository and Issue Atlas charts its open issues into Now, Next, and Later lanes. Verdict Kit suggests a lane and effort for each issue, sends close calls to review, and picks a first step.
+- [Markdown Studio](https://pwa.markdownstudio.eu/) is a Markdown editor with live preview and Mermaid diagrams. There is also a [desktop app](https://github.com/theoklitosBam7/markdown-studio).
+- [Same Task](https://theoklitosbam7.github.io/same-task/) lets you grade AI models blind on the same task, then shows the time and cost of each one.
+- [Katharografo](https://katharografo.bampouris.eu/) turns Greeklish into Greek on your own device.
 
-**[Run it locally](https://github.com/theoklitosBam7/issue-atlas#run-it)**
+For macOS, [Dromograph](https://github.com/theoklitosBam7/dromograph) shows why a GitHub Actions run was slow, and [CodexMeter](https://github.com/theoklitosBam7/CodexMeter) puts Codex limits in the menu bar.
 
-### Triage
-
-https://github.com/user-attachments/assets/51361f1f-b46a-4f26-9012-dc34b327b224
-
-A dark mode request goes to the feature team with low urgency. [Triage](https://github.com/theoklitosBam7/triage) uses the Verdict Kit SDK and a local Ollama model to make that call.
-
-**[Run it locally](https://github.com/theoklitosBam7/triage#run-the-demo)**
-
-## Coding agent tools
-
-| Project | What it does |
-| --- | --- |
-| **[Verdict Kit](https://github.com/theoklitosBam7/tb-verdict-kit)** | Flags proposed tool calls for review using an advisory policy. |
-| **[tb-pi-package](https://github.com/theoklitosBam7/tb-pi-package)** | Extends the Pi coding agent with subagents, structured questions, web search, and cost reports. |
-| **[MCP Git Commit Generator](https://github.com/theoklitosBam7/mcp-git-commit-generator)** | Drafts a Conventional Commit from staged changes only. [Install from PyPI](https://pypi.org/project/mcp-git-commit-generator/). |
-
-More agent tooling: [Pstack Portable](https://github.com/theoklitosBam7/pstack-portable) · [Reusable skills](https://github.com/theoklitosBam7/skills)
-
-Developer apps: [Markdown Studio](https://github.com/theoklitosBam7/markdown-studio) (Markdown with live preview and Mermaid) · [CodexMeter](https://github.com/theoklitosBam7/CodexMeter) (Codex CLI limits in the macOS menu bar)
-
-## Writing and teaching
-
-**Latest posts**
+## Writing and courses
 
 <!-- BLOG-POST-LIST:START -->
 - [Why I stopped opening pull requests for myself](https://www.bampouris.eu/blog/why-i-stopped-opening-pull-requests-for-myself/)
 - [What Makes an AI Coding Agent Worth Trusting](https://www.bampouris.eu/blog/agents-worth-trusting/)
-- [Mastering React useEffect: An AI Agent Skill for Idiomatic Side Effects](https://www.bampouris.eu/blog/react-useeffect-guide-skill/)
 <!-- BLOG-POST-LIST:END -->
 
-**Learn:** [Dependency Injection in TypeScript](https://www.bampouris.eu/courses/dependency-injection/), a series of short, framework-free lessons.
-
-[More on bampouris.eu →](https://www.bampouris.eu/blog/)
+Free courses: [Dependency Injection in TypeScript](https://www.bampouris.eu/courses/dependency-injection/) and [Reading Blood for TypeScript Developers](https://www.bampouris.eu/courses/reading-blood/).
